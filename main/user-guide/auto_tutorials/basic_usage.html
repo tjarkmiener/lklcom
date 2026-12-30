@@ -7,7 +7,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>Tutorial 1 Basic usage of lklcom &#8212; lklcom 1.0.1.dev5+gd79e2aec5 documentation</title>
+    <title>Tutorial 1 Basic usage of lklcom &#8212; lklcom 1.0.1.dev8+g777888b03 documentation</title>
   
   
   
@@ -25,9 +25,9 @@
     </style>
   </noscript>
   
-  <!-- Loaded before other Sphinx assets -->
-  <link href="../../_static/styles/theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
-<link href="../../_static/styles/pydata-sphinx-theme.css?digest=75c7c72ae941e8b558d8" rel="stylesheet" />
+  
+  <link href="../../_static/styles/theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=366ec14ee10bffa6bf17" rel=stylesheet>
 
     <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
     <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery.css?v=c83e6b79" />
@@ -38,20 +38,20 @@
     <link rel="stylesheet" type="text/css" href="../../_static/lklcom.css?v=de14cdd0" />
     <link rel="stylesheet" type="text/css" href="../../_static/zenodo-icon.css?v=2410d434" />
   
-  <!-- So that users can add custom icons -->
-  <script defer src="../../_static/scripts/fontawesome.js?digest=75c7c72ae941e8b558d8"></script>
-  <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8" />
-<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8" />
+  
+  <script defer src="../../_static/scripts/fontawesome.js?digest=366ec14ee10bffa6bf17"></script>
+  
+  <link rel=preload as=script href="../../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17">
+<link rel=preload as=script href="../../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17">
 
-    <script src="../../_static/documentation_options.js?v=8c16e343"></script>
+    <script src="../../_static/documentation_options.js?v=d3a81af2"></script>
     <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../../_static/sg-tags.js?v=d80f6fa4"></script>
     <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'user-guide/auto_tutorials/basic_usage';</script>
     <script>
-        DOCUMENTATION_OPTIONS.theme_version = '0.24.0';
+        DOCUMENTATION_OPTIONS.theme_version = '0.26.0';
         DOCUMENTATION_OPTIONS.theme_switcher_json_url = 'https://tjarkmiener.github.io/lklcom/_static/switcher.json';
         DOCUMENTATION_OPTIONS.theme_switcher_version_match = 'main';
         DOCUMENTATION_OPTIONS.show_version_warning_banner =
@@ -66,7 +66,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="color-scheme" content="light dark"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="1.0.1.dev5+gd79e2aec5" />
+  <meta name="docsearch:version" content="1.0.1.dev8+g777888b03" />
   
     
     <script src="../../_static/searchtools.js"></script>
@@ -88,7 +88,8 @@
   
   
   
-  <dialog id="pst-search-dialog">
+  
+  <dialog id="pst-search-dialog" tabindex="-1">
     
 <form class="bd-search d-flex align-items-center"
       action="../../search.html"
@@ -103,7 +104,7 @@
          autocorrect="off"
          autocapitalize="off"
          spellcheck="false"/>
-  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+  <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
 </form>
   </dialog>
 
@@ -136,8 +137,8 @@
     
     
     
-    <img src="../../_static/Gloryduck_logo_transparent.png" class="logo__image only-dark" alt="lklcom 1.0.1.dev5+gd79e2aec5 documentation - Home"/>
-    <img src="../../_static/Gloryduck_logo_transparent.png" class="logo__image only-light pst-js-only" alt="lklcom 1.0.1.dev5+gd79e2aec5 documentation - Home"/>
+    <img src="../../_static/Gloryduck_logo_transparent.png" class="logo__image only-dark" alt="lklcom 1.0.1.dev8+g777888b03 documentation - Home"/>
+    <img src="../../_static/Gloryduck_logo_transparent.png" class="logo__image only-light pst-js-only" alt="lklcom 1.0.1.dev8+g777888b03 documentation - Home"/>
   
   
 </a></div>
@@ -150,15 +151,15 @@
     data-bs-toggle="dropdown"
     aria-haspopup="listbox"
     aria-controls="pst-version-switcher-list-2"
-    aria-label="Version switcher list"
+    aria-label="Documentation version: Choose version"
   >
-    Choose version  <!-- this text may get changed later by javascript -->
+    Choose version  <!-- this text may get changed later by JavaScript -->
     <span class="caret"></span>
   </button>
   <div id="pst-version-switcher-list-2"
     class="version-switcher__menu dropdown-menu list-group-flush py-0"
     role="listbox" aria-labelledby="pst-version-switcher-button-2">
-    <!-- dropdown will be populated by javascript on page load -->
+    <!-- dropdown will be populated by JavaScript on page load -->
   </div>
 </div></div>
     
@@ -217,10 +218,10 @@
         <div class="navbar-item navbar-persistent--container">
           
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
         </div>
       
@@ -295,10 +296,10 @@
   
     <div class="navbar-persistent--mobile">
 
-<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-keyshortcuts="Control+K" data-bs-placement="bottom" data-bs-toggle="tooltip">
  <i class="fa-solid fa-magnifying-glass"></i>
  <span class="search-button__default-text">Search</span>
- <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+ <span class="search-button__kbd-shortcut" aria-hidden="true"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
 </button>
     </div>
   
@@ -678,16 +679,16 @@ implement another subclass.</p>
 </span><span class="nb">print</span><span class="p">(</span><a class="sphx-glr-backref-module-lklcom sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../../api-reference/core.html#lklcom.jfactor.Custom" title="lklcom.Custom"><span class="n">custom_jfactor</span></a><span class="o">.</span><span class="n">get_logJ</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="w">
 </span><span class="nb">print</span><span class="p">(</span><a class="sphx-glr-backref-module-lklcom sphx-glr-backref-type-py-class sphx-glr-backref-instance reference internal" href="../../api-reference/core.html#lklcom.jfactor.Custom" title="lklcom.Custom"><span class="n">custom_jfactor</span></a><span class="o">.</span><span class="n">get_DlogJ</span><span class="p">(</span><span class="p">)</span><span class="p">)</span><span class="w">
 </span></pre></div></div>
-<div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>&lt;lklcom.jfactor.GeringerSameth object at 0x7f3aeb05a780&gt;
+<div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>&lt;lklcom.jfactor.GeringerSameth object at 0x7fe8eaefa9f0&gt;
 {'Segue1': {'MAGIC': np.float64(18.94), 'IACT': np.float64(19.02), 'HAWC': np.float64(19.36)}, 'Draco': {'HAWC': np.float64(19.05), 'MAGIC': np.float64(18.01), 'IACT': np.float64(18.12)}, 'UrsaMajorII': {'MAGIC': np.float64(18.68), 'IACT': np.float64(18.79), 'HAWC': np.float64(19.42)}}
 {'Segue1': {'MAGIC': np.float64(0.37), 'IACT': np.float64(0.35), 'HAWC': np.float64(0.35)}, 'Draco': {'HAWC': np.float64(0.21), 'MAGIC': np.float64(0.18), 'IACT': np.float64(0.15)}, 'UrsaMajorII': {'MAGIC': np.float64(0.48), 'IACT': np.float64(0.46), 'HAWC': np.float64(0.42)}}
-&lt;lklcom.jfactor.GeringerSameth object at 0x7f3af8fb2ba0&gt;
+&lt;lklcom.jfactor.GeringerSameth object at 0x7fe9025d39e0&gt;
 {'Segue1': {'IACT': np.float64(19.36)}}
 {'Segue1': {'IACT': np.float64(0.35)}}
-&lt;lklcom.jfactor.Bonnivard object at 0x7f3aeaf91dc0&gt;
+&lt;lklcom.jfactor.Bonnivard object at 0x7fe8eaefa9f0&gt;
 {'UrsaMajorII': {'IACT': np.float64(18.9449)}}
 {'UrsaMajorII': {'IACT': np.float64(0.4038)}}
-&lt;lklcom.jfactor.Custom object at 0x7f3aecb78c50&gt;
+&lt;lklcom.jfactor.Custom object at 0x7fe8e99604a0&gt;
 {'Segue1': {'IACT': 19.25}}
 {'Segue1': {'IACT': 0.25}}
 </pre></div>
@@ -793,13 +794,27 @@ directory.</p>
 </span></pre></div></div>
 <div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>[1.0000000e-28 1.0230001e-28 1.0470000e-28 ... 9.5499997e-19 9.7720005e-19
  9.9999994e-19]
-[12/04/26 20:39:05] INFO     Combining channel 'bb' across 31 simulations (j_nuisance=True)
-  Combining [bb]... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 31/31 sim: simu_30 0:01:15 &lt; 0:00:00
-[12/04/26 20:40:20] INFO     Combined 31 simulations for channel 'bb' in 75.9 s (0.409 sims/s) -&gt;
+[12/30/26 12:57:51] INFO     Combining channel 'bb' across 31 simulations (j_nuisance=True)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+  Combining [bb]... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 31/31 sim: simu_30 0:00:53 &lt; 0:00:00
+[12/30/26 12:58:45] INFO     Combined 31 simulations for channel 'bb' in 53.5 s (0.58 sims/s) -&gt;
                              /home/runner/.cache/lklcom/tutorial-output/basic_usage
   Merging [basic_usage_results.hdf5]... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 31/31 file: bb_simu9.h5 0:00:00 &lt; 0:00:00
-[12/04/26 20:40:21] INFO     Merged 31 files into /home/runner/.cache/lklcom/tutorial-output/basic_usage_results.hdf5 in
-                             0.182 s
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+                    INFO     Merged 31 files into /home/runner/.cache/lklcom/tutorial-output/basic_usage_results.hdf5 in
+                             0.123 s
 </pre></div>
 </div>
 <p>The stacked analysis can also be performed via <code class="docutils literal notranslate"><span class="pre">run_cluster()</span></code>, which was
@@ -836,10 +851,34 @@ the cluster script on the command line:</p>
 </span><span class="c1"># Merge the output files into one single hdf5 containing all ULs</span><span class="w">
 </span><a class="sphx-glr-backref-module-lklcom sphx-glr-backref-type-py-function reference internal" href="../../api-reference/io.html#lklcom.io.merge_to_lklcom" title="lklcom.merge_to_lklcom"><span class="n">lklcom</span><span class="o">.</span><span class="n">io</span><span class="o">.</span><span class="n">merge_to_lklcom</span></a><span class="p">(</span><span class="n">output_dir</span><span class="p">,</span> <span class="n">output_file</span><span class="p">)</span><span class="w">
 </span></pre></div></div>
-<div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>  Cluster [WW] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 31/31 sim: simu_30 0:02:35 &lt; 0:00:00
+<div class="sphx-glr-script-out highlight-none notranslate"><div class="highlight"><pre><span></span>  Cluster [WW] ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 31/31 sim: simu_30 0:01:49 &lt; 0:00:00
   Merging [basic_usage_results.hdf5]... ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62/62 file: bb_simu9.h5 0:00:00 &lt; 0:00:00
-[12/04/26 20:42:57] INFO     Merged 62 files into /home/runner/.cache/lklcom/tutorial-output/basic_usage_results.hdf5 in
-                             0.364 s
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/tables/attributeset.py:502: PickleSecurityWarning: serializing objects with pickle creates data that requires unpickling to read; only unpickle data from trusted sources
+  self._g_setattr(self._v_node, name, stvalue)
+[12/30/26 13:00:35] INFO     Merged 62 files into /home/runner/.cache/lklcom/tutorial-output/basic_usage_results.hdf5 in
+                             0.262 s
 </pre></div>
 </div>
 </section>
@@ -911,7 +950,7 @@ the output HDF5 file.</p>
 <li><img src="../../_images/sphx_glr_basic_usage_001.png" srcset="../../_images/sphx_glr_basic_usage_001.png" alt="lklcom magic mock" class = "sphx-glr-multi-img"/></li>
 <li><img src="../../_images/sphx_glr_basic_usage_002.png" srcset="../../_images/sphx_glr_basic_usage_002.png" alt="lklcom magic mock" class = "sphx-glr-multi-img"/></li>
 </ul>
-<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (3 minutes 53.531 seconds)</p>
+<p class="sphx-glr-timing"><strong>Total running time of the script:</strong> (2 minutes 44.409 seconds)</p>
 <div class="sphx-glr-footer sphx-glr-footer-example docutils container" id="sphx-glr-download-user-guide-auto-tutorials-basic-usage-py">
 <div class="sphx-glr-download sphx-glr-download-jupyter docutils container">
 <p><a class="reference download internal" download="" href="../../_downloads/a3ad141f9e39b8191c779ece3815ea28/basic_usage.ipynb"><code class="xref download docutils literal notranslate"><span class="pre">Download</span> <span class="pre">Jupyter</span> <span class="pre">notebook:</span> <span class="pre">basic_usage.ipynb</span></code></a></p>
@@ -1005,9 +1044,9 @@ the output HDF5 file.</p>
     </div>
   </div>
   
-  <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script defer src="../../_static/scripts/bootstrap.js?digest=75c7c72ae941e8b558d8"></script>
-<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=75c7c72ae941e8b558d8"></script>
+  
+  <script defer src="../../_static/scripts/bootstrap.js?digest=366ec14ee10bffa6bf17"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=366ec14ee10bffa6bf17"></script>
 
   <footer class="bd-footer">
 <div class="bd-footer__inner bd-page-width">
@@ -1018,7 +1057,7 @@ the output HDF5 file.</p>
 
   <p class="copyright">
     
-      © Copyright Tjark Miener.  Last updated 04 Dec 2026 20:39.
+      © Copyright Tjark Miener.  Last updated 30 Dec 2026 12:57.
       <br/>
     
   </p>
@@ -1040,7 +1079,7 @@ the output HDF5 file.</p>
         <div class="footer-item">
 <p class="theme-version">
   <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
-  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.24.0.
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.26.0.
 </p></div>
       
     </div>

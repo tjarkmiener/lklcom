@@ -1,1 +1,1 @@
-Schedule the GitHub Actions CI workflow to run monthly on the first Monday of the month at 08:00 UTC.
+Schedule the GitHub Actions CI workflow to run monthly on the 1st of each month at 08:00 UTC.

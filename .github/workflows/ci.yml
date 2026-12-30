@@ -18,7 +18,9 @@ on:
         type: boolean
         default: false
   schedule:
-    - cron: "0 7 * * 1"  # Weekly on Monday at 08:00 CET (07:00 UTC)
+    # Runs at 08:00 UTC on Mondays; lint's schedule-guard restricts execution
+    # to the first Monday of each month (POSIX cron treats DOM + DOW as OR).
+    - cron: "0 8 * * 1"
 
 env:
   MPLBACKEND: Agg
@@ -26,24 +28,47 @@ env:
 jobs:
   lint:
     runs-on: ubuntu-24.04
+    outputs:
+      should_run: ${{ steps.schedule-guard.outputs.should_run }}
     steps:
+      - name: Check monthly schedule window
+        id: schedule-guard
+        run: |
+          if [[ "${{ github.event_name }}" != "schedule" ]]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          else
+            dow="$(date -u +%u)"
+            monday_dom="$(date -u -d "-$((dow - 1)) days" +%-d)"
+            if (( monday_dom <= 7 )); then
+              echo "should_run=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "Skipping scheduled run: Monday day-of-month is $monday_dom (> 7)."
+              echo "should_run=false" >> "$GITHUB_OUTPUT"
+            fi
+          fi
       - uses: actions/checkout@v6
+        if: steps.schedule-guard.outputs.should_run == 'true'
         with:
           fetch-depth: 0
           ref: ${{ github.event_name == 'workflow_dispatch' && format('refs/tags/{0}', inputs.tag) || '' }}
       - name: Set up Python
+        if: steps.schedule-guard.outputs.should_run == 'true'
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - uses: pre-commit/action@v3.0.1
+        if: steps.schedule-guard.outputs.should_run == 'true'
         with:
           extra_args: --files $(git diff --diff-filter=d origin/main --name-only)
 
   pixi:
     needs: lint
     if: >-
-      github.event_name != 'pull_request' ||
-      !contains(github.event.pull_request.labels.*.name, 'documentation-only')
+      needs.lint.outputs.should_run == 'true' &&
+      (
+        github.event_name != 'pull_request' ||
+        !contains(github.event.pull_request.labels.*.name, 'documentation-only')
+      )
     strategy:
       fail-fast: false
       matrix:
@@ -82,8 +107,11 @@ jobs:
   pip:
     needs: lint
     if: >-
-      github.event_name != 'pull_request' ||
-      !contains(github.event.pull_request.labels.*.name, 'documentation-only')
+      needs.lint.outputs.should_run == 'true' &&
+      (
+        github.event_name != 'pull_request' ||
+        !contains(github.event.pull_request.labels.*.name, 'documentation-only')
+      )
     strategy:
       fail-fast: false
       matrix:
@@ -110,6 +138,7 @@ jobs:
 
   docs:
     needs: lint
+    if: needs.lint.outputs.should_run == 'true'
     runs-on: ubuntu-24.04
     permissions:
       contents: read
